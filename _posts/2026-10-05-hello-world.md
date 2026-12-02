@@ -5,11 +5,9 @@ date: 2026-10-05
 tags: [meta]
 ---
 
-This is the first post. It mainly exists to confirm that LaTeX works.
+Harald Bohr is credited with saying that if mathematics does not teach us
+to think correctly, at least it teaches us how easy it is to think incorrectly.
 
-Inline maths: the Brownian motion $W_t$ satisfies $W_t - W_s \sim \mathcal{N}(0, t-s)$ for $s < t$.
-
-Display maths, with an equation number:
 
 $$
 \begin{equation}
